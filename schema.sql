@@ -1,6 +1,4 @@
 -- SC2207 group coursework (2026), SDAE Team 4.
--- Reconstructed from the team report for portfolio review; not solely authored by one member.
--- Dialect: SQL Server T-SQL.
 
 CREATE TABLE CLIENT (
     CLIENTID VARCHAR(10) NOT NULL PRIMARY KEY,
