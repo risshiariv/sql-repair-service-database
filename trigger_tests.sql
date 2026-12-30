@@ -1,6 +1,4 @@
--- SC2207 group coursework (2026), SDAE Team 4.
--- Reconstructed from the team report for portfolio review; not solely authored by one member.
--- Dialect: SQL Server T-SQL.
+-- SC2207 group coursework (2026), SDAE Team 4
 
 -- Run after triggers.sql, once on a fresh sample database.
 -- First two inserts should succeed and reduce stock P30 from 3 to 1.
