@@ -1,6 +1,4 @@
 -- SC2207 group coursework (2026), SDAE Team 4.
--- Reconstructed from the team report for portfolio review; not solely authored by one member.
--- Dialect: SQL Server T-SQL.
 
 -- Q5: low-stock allocation rule from the report. Run after sample_data.sql.
 GO
