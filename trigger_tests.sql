@@ -1,0 +1,24 @@
+-- SC2207 group coursework (2026), SDAE Team 4.
+-- Reconstructed from the team report for portfolio review; not solely authored by one member.
+-- Dialect: SQL Server T-SQL.
+
+-- Run after triggers.sql, once on a fresh sample database.
+-- First two inserts should succeed and reduce stock P30 from 3 to 1.
+-- Third should fail with error 50005.
+
+INSERT INTO dbo.PROCEDURE_CONSUMES_PART (TICKETID, SERIALID, PROCEDURE_NO,
+  PART_CODE, ASSIGNED_DATETIME, QUANTITY, LOCKEDIN_PRICE) VALUES ('T301', 'S301', 1,
+  'P30', '2026-11-03 09:00:00', 1, 180.00);
+GO
+INSERT INTO dbo.PROCEDURE_CONSUMES_PART (TICKETID, SERIALID, PROCEDURE_NO,
+  PART_CODE, ASSIGNED_DATETIME, QUANTITY, LOCKEDIN_PRICE) VALUES ('T304', 'S302', 1,
+  'P30', '2026-11-03 09:30:00', 1, 180.00);
+GO
+SELECT PART_CODE, CURRENT_QTY FROM dbo.PARTS WHERE PART_CODE = 'P30';
+GO
+INSERT INTO dbo.PROCEDURE_CONSUMES_PART (TICKETID, SERIALID, PROCEDURE_NO,
+  PART_CODE, ASSIGNED_DATETIME, QUANTITY, LOCKEDIN_PRICE) VALUES ('T303', 'S303', 1,
+  'P30', '2026-11-03 10:00:00', 1, 180.00);
+GO
+SELECT PART_CODE, CURRENT_QTY FROM dbo.PARTS WHERE PART_CODE = 'P30';
+GO
