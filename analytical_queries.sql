@@ -1,6 +1,4 @@
 -- SC2207 group coursework (2026), SDAE Team 4.
--- Reconstructed from the team report for portfolio review; not solely authored by one member.
--- Dialect: SQL Server T-SQL.
 
 -- Q1: Repair procedures under three billable hours by station and device category
 SELECT R.STATIONID, W.STATION_TYPE,
