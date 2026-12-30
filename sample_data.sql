@@ -1,8 +1,4 @@
 -- SC2207 group coursework (2026), SDAE Team 4.
--- Reconstructed from the team report for portfolio review; not solely authored by one member.
--- Dialect: SQL Server T-SQL.
-
--- Contact and organisation details replaced with dummy values.
 
 INSERT INTO CLIENT (CLIENTID, EMAIL, NAME, CONTACT_NO, ADDRESS,
   ACCOUNT_CREATION_DATE) VALUES
